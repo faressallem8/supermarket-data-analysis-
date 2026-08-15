@@ -47,7 +47,7 @@ The following data-cleaning steps were performed:
 
 **Result:**
 
-> Update with your result. for example Revenue by City
+> 315854.992
 
 ---
 
@@ -55,11 +55,11 @@ The following data-cleaning steps were performed:
 
 **Highest Revenue City:**
 
-> Update with your result.
+> Naypyitaw
 
 **Result / Screenshot:**
 
-> Add your table or image here.
+> ![img.png](img.png)
 
 ---
 
@@ -67,11 +67,11 @@ The following data-cleaning steps were performed:
 
 **Most Profitable Branch:**
 
-> Update with your result.
+> Giza
 
 **Result / Screenshot:**
 
-> Add your table or image here.
+> ![img_1.png](img_1.png)
 
 ---
 
@@ -79,11 +79,11 @@ The following data-cleaning steps were performed:
 
 **Top-Performing Category:**
 
-> Update with your result.
+> Food and Beverages
 
 **Result / Screenshot:**
 
-> Add your table or image here.
+> ![img_2.png](img_2.png)
 
 ---
 
@@ -91,7 +91,7 @@ The following data-cleaning steps were performed:
 
 **Customer Type That Spends More:**
 
-> Update with your result.
+> Member
 
 ---
 
@@ -99,7 +99,7 @@ The following data-cleaning steps were performed:
 
 **Most Popular Payment Method:**
 
-> Update with your result.
+> cash
 
 ---
 
@@ -107,7 +107,7 @@ The following data-cleaning steps were performed:
 
 **Average Transaction Value:**
 
-> Update with your result.
+> 319.691
 
 ---
 
@@ -115,7 +115,7 @@ The following data-cleaning steps were performed:
 
 **Branch with the Highest Satisfaction:**
 
-> Update with your result.
+> Alex
 
 ---
 
@@ -123,11 +123,11 @@ The following data-cleaning steps were performed:
 
 **Highest Sales Day:**
 
-> Update with your result.
+> Day 15 of the month
 
 **Highest Sales Month:**
 
-> Update with your result.
+> First month (January)
 
 ---
 
@@ -135,7 +135,7 @@ The following data-cleaning steps were performed:
 
 **Overall Satisfaction Percentage:**
 
-> Update with your result.
+> 50.3036
 
 ---
 
