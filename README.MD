@@ -59,7 +59,11 @@ The following data-cleaning steps were performed:
 
 **Result / Screenshot:**
 
-> ![img.png](img.png)
+| City | Value |
+|------|-------|
+| Mandalay | 104,939.00 |
+| Naypyitaw | 108,241.82 |
+| Yangon | 102,674.18 |
 
 ---
 
@@ -71,7 +75,11 @@ The following data-cleaning steps were performed:
 
 **Result / Screenshot:**
 
-> ![img_1.png](img_1.png)
+| Branch | Value |
+|--------|-------|
+| alex | 102,674.18 |
+| cairo | 104,939.00 |
+| giza | 108,241.82 |
 
 ---
 
@@ -83,7 +91,14 @@ The following data-cleaning steps were performed:
 
 **Result / Screenshot:**
 
-> ![img_2.png](img_2.png)
+| Product Line | Value |
+|--------------|-------|
+| Electronic accessories | 52,488.36 |
+| Fashion accessories | 53,617.26 |
+| Food and beverages | 55,065.61 |
+| Health and beauty | 48,639.64 |
+| Home and lifestyle | 52,458.78 |
+| Sports and travel | 53,585.34 |
 
 ---
 
